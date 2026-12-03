@@ -1,0 +1,15 @@
+{
+  "name": "Wyrmwind: Skyriders of the Shattered Realm",
+  "short_name": "Wyrmwind",
+  "description": "A high-fantasy 3D flight game. Ride a wyvern, griffon, pegasus or phoenix.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "fullscreen",
+  "orientation": "landscape",
+  "background_color": "#21163a",
+  "theme_color": "#21163a",
+  "icons": [
+    { "src": "icon.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "icon.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}
