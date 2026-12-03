@@ -2,7 +2,7 @@
 
 A tiny high-fantasy 3D flight game that runs in the browser and installs as a PWA. Choose a **Wyvern**, **Griffon**, **Pegasus** or **Phoenix**, then fly a loop of 12 golden rings across a low-poly archipelago of mountains, castles and floating islands.
 
-**Play:** https://malixx00.github.io/wyrmwind/
+**Play:** https://winedotemu.github.io/wyrmwind/
 
 ## Controls
 | Action | Keyboard | Touch |
